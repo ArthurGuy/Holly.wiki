@@ -10,3 +10,7 @@
 
 ### Motor
 - Attaching the motor to the motor arm: M3 socket cap bolt, 6mm
+
+
+### Optical flow sensor
+- Bracket to 2020, M5 button head bolt, 16mm
