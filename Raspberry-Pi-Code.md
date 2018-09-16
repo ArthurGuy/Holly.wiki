@@ -10,3 +10,13 @@ Manual libraries
 https://github.com/RPi-Distro/RTIMULib/tree/master/Linux
 - Build and install library and run calibration
 - Build and install python library
+
+## Setup
+`sudo nano /etc/modules`
+Ensure the following are listed
+```
+i2c-bcm2708
+i2c-dev
+```
+
+Download and install the Piface RTC code
