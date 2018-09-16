@@ -20,3 +20,7 @@ i2c-dev
 ```
 
 Download and install the Piface RTC code
+
+#Shutdown button
+This library is used but with a modified pin of 26 and a shutdown timeout of 2 seconds
+https://github.com/scruss/shutdown_button
