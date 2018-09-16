@@ -25,3 +25,12 @@ Download and install the Piface RTC code
 ### Shutdown button
 This library is used but with a modified pin of 26 and a shutdown timeout of 2 seconds
 https://github.com/scruss/shutdown_button
+
+
+### Startup environment
+Ensure `~./bashrc` contains
+```
+export ROS_IP=192.168.1.60
+source /opt/ros/kinetic/setup.bash
+#source ~/ros_catkin_ws/devel/setup.bash
+```
