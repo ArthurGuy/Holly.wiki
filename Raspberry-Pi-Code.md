@@ -11,7 +11,8 @@ https://github.com/RPi-Distro/RTIMULib/tree/master/Linux
 - Build and install library and run calibration
 - Build and install python library
 
-## Setup
+# Setup
+### RTC
 `sudo nano /etc/modules`
 Ensure the following are listed
 ```
@@ -21,6 +22,6 @@ i2c-dev
 
 Download and install the Piface RTC code
 
-#Shutdown button
+### Shutdown button
 This library is used but with a modified pin of 26 and a shutdown timeout of 2 seconds
 https://github.com/scruss/shutdown_button
