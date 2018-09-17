@@ -12,10 +12,8 @@ https://github.com/RPi-Distro/RTIMULib/tree/master/Linux
 - Build and install python library
 
 # Setup
-Download Ubuntu 16.04 - unofficial build
-https://wiki.ubuntu.com/ARM/RaspberryPi
-
-https://medium.com/a-swift-misadventure/how-to-setup-your-raspberry-pi-2-3-with-ubuntu-16-04-without-cables-headlessly-9e3eaad32c01
+Download Ubuntu Mate 16.04
+https://ubuntu-mate.org/download/
 
 ### RTC
 `sudo nano /etc/modules`
