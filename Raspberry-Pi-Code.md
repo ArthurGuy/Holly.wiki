@@ -12,8 +12,12 @@ https://github.com/RPi-Distro/RTIMULib/tree/master/Linux
 - Build and install python library
 
 # Setup
-Download Ubuntu Mate 16.04
+
+### Download Ubuntu Mate 16.04
 https://ubuntu-mate.org/download/
+
+### ROS Setup process
+http://wiki.ros.org/kinetic/Installation/Ubuntu
 
 ### RTC
 `sudo nano /etc/modules`
