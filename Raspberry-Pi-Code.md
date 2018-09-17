@@ -4,6 +4,8 @@
 ros-kinetic-imu-filter-madgwick
 ros-kinetic-robot-localization
 ros-kinetic-joint-state-publisher
+ros-kinetic-rosserial-arduino
+ros-kinetic-rosserial
 ```
 
 Manual libraries
