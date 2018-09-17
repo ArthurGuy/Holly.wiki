@@ -7,6 +7,7 @@ ros-kinetic-joint-state-publisher
 ros-kinetic-rosserial-arduino
 ros-kinetic-rosserial
 ros-kinetic-robot-upstart
+supervisor
 ```
 
 Manual libraries
@@ -35,6 +36,9 @@ i2c-dev
 Download and install the [PiFace RTC](http://www.piface.org.uk/products/piface_clock/) code.
 
 https://github.com/piface/PiFace-Real-Time-Clock
+
+
+
 
 ### Shutdown button
 This library is used but with a modified pin of 26 and a shutdown timeout of 2 seconds
