@@ -6,6 +6,7 @@ ros-kinetic-robot-localization
 ros-kinetic-joint-state-publisher
 ros-kinetic-rosserial-arduino
 ros-kinetic-rosserial
+ros-kinetic-robot-upstart
 ```
 
 Manual libraries
