@@ -52,3 +52,14 @@ export ROS_IP=192.168.1.60
 source /opt/ros/kinetic/setup.bash
 #source ~/ros_catkin_ws/devel/setup.bash
 ```
+
+# Autostart
+Supervisor is used to manage the execution of the script by the root user on startup
+
+```
+cp /home/holly/catkin_ws/src/Holly/holly-ros.conf /etc/supervisor/conf.d/holly-ros.conf`
+
+sudo supervisorctl reread
+sudo supervisorctl update
+sudo service supervisor restart
+```
