@@ -8,6 +8,7 @@ ros-kinetic-rosserial-arduino
 ros-kinetic-rosserial
 ros-kinetic-robot-upstart
 supervisor
+libqt4-dev
 ```
 
 Manual libraries
