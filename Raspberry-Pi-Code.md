@@ -12,6 +12,11 @@ supervisor
 libqt4-dev
 ```
 
+pip
+```
+sudo pip install adafruit-ads1x15
+```
+
 Manual libraries
 
 ### IMU Library
