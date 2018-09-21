@@ -3,6 +3,7 @@
 ```
 ros-kinetic-imu-filter-madgwick
 ros-kinetic-robot-localization
+ros-kinetic-robot-state-publisher
 ros-kinetic-joint-state-publisher
 ros-kinetic-rosserial-arduino
 ros-kinetic-rosserial
