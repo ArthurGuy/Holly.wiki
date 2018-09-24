@@ -45,6 +45,8 @@ Download and install the [PiFace RTC](http://www.piface.org.uk/products/piface_c
 https://github.com/piface/PiFace-Real-Time-Clock
 
 
+### Custom messages
+`catkin_make` needs to be run to build the custom messages
 
 
 ### Shutdown button
