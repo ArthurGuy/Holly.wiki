@@ -15,6 +15,8 @@ libqt4-dev
 pip
 ```
 sudo pip install adafruit-ads1x15
+sudo pip install smbus2
+sudo pip install vl53l1x
 ```
 
 Manual libraries
