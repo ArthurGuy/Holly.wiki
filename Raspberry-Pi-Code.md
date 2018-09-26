@@ -16,7 +16,6 @@ pip
 ```
 sudo pip install adafruit-ads1x15
 sudo pip install smbus2
-sudo pip install vl53l1x
 ```
 
 Manual libraries
@@ -25,6 +24,10 @@ Manual libraries
 https://github.com/RPi-Distro/RTIMULib/tree/master/Linux
 - Build and install library and run calibration
 - Build and install python library
+
+### VL53L0X library
+https://github.com/johnbryanmoore/VL53L0X_rasp_python
+- Code in the codebase, navigate to the right directory and `make`
 
 # Setup
 
