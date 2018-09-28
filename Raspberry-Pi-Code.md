@@ -58,6 +58,11 @@ https://github.com/piface/PiFace-Real-Time-Clock
 This library is used but with a modified pin of 26 and a shutdown timeout of 2 seconds
 https://github.com/scruss/shutdown_button
 
+### Motor USB Serial connection
+Map the teensy to a consistent name through a udev rule
+```
+SUBSYSTEM=="tty", ATTRS{idVendor}=="16c0", ATTRS{idProduct}=="0483", SYMLINK+="rosSerial"
+```
 
 ### Startup environment
 Ensure `~./bashrc` contains
