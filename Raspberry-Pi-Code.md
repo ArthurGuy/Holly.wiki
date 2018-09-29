@@ -8,6 +8,9 @@ ros-kinetic-joint-state-publisher
 ros-kinetic-rosserial-arduino
 ros-kinetic-rosserial
 ros-kinetic-robot-upstart
+ros-kinetic-xiaoqiang-freenect-launch
+ros-kinetic-freenect-launch
+freenect
 supervisor
 libqt4-dev
 ```
