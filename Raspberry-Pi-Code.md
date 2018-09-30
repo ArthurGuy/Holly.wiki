@@ -10,6 +10,7 @@ ros-kinetic-rosserial
 ros-kinetic-robot-upstart
 ros-kinetic-xiaoqiang-freenect-launch
 ros-kinetic-freenect-launch
+ros-kinetic-pointcloud-to-laserscan
 freenect
 supervisor
 libqt4-dev
