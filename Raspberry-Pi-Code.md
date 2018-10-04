@@ -13,6 +13,7 @@ ros-kinetic-freenect-launch
 ros-kinetic-pointcloud-to-laserscan
 ros-kinetic-map-server
 ros-kinetic-move-base
+ros-kinetic-amcl
 freenect
 supervisor
 libqt4-dev
