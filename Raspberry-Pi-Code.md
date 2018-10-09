@@ -16,6 +16,7 @@ ros-kinetic-move-base
 ros-kinetic-amcl
 freenect
 supervisor
+ntpdate
 libqt4-dev
 ```
 
