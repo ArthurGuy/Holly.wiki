@@ -89,3 +89,6 @@ sudo supervisorctl reread
 sudo supervisorctl update
 sudo service supervisor restart
 ```
+
+# RTL8812au USB WiFi Adapter
+https://raspberrypi.stackexchange.com/questions/64502/install-drivers-for-rtl8812au-wireless-usb-adapter
