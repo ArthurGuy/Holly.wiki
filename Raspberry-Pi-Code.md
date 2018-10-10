@@ -1,4 +1,4 @@
-Initial Setup
+### Initial Setup
 ```
 sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu $(lsb_release -sc) main" > /etc/apt/sources.list.d/ros-latest.list'
 
@@ -103,3 +103,7 @@ sudo service supervisor restart
 
 # RTL8812au USB WiFi Adapter
 https://raspberrypi.stackexchange.com/questions/64502/install-drivers-for-rtl8812au-wireless-usb-adapter
+
+# Debug
+Check nodes and connections
+`roswtf`
