@@ -34,9 +34,17 @@ pip
 ```
 sudo pip install adafruit-ads1x15
 sudo pip install smbus2
+sudo pip install pigpio
 ```
 
-Manual libraries
+### Autostart pigpio
+This is needed to talk to the IMU over i2c rather than the smbus system
+```
+sudo systemctl enable pigpiod.service
+```
+
+
+## Manual libraries
 
 ### IMU Library
 https://github.com/RPi-Distro/RTIMULib/tree/master/Linux
