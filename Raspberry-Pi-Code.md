@@ -25,7 +25,7 @@ ros-kinetic-amcl
 freenect
 supervisor
 ntpdate
-chrony
+ntp
 htop
 libqt4-dev
 ```
@@ -107,6 +107,19 @@ cp /home/holly/catkin_ws/src/Holly/holly-ros.conf /etc/supervisor/conf.d/holly-r
 sudo supervisorctl reread
 sudo supervisorctl update
 sudo service supervisor restart
+```
+
+# Time NTP Server
+Add the following lines to `/etc/ntp.conf`
+## Master
+```
+restrict 192.168.1.0 mask 255.255.255.0 nomodify notrap
+```
+
+## Slave
+Comment out the pool entries and add the following
+```
+pool 192.168.1.60 iburst
 ```
 
 # RTL8812au USB WiFi Adapter
