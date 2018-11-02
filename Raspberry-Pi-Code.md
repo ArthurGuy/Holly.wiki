@@ -64,6 +64,25 @@ https://ubuntu-mate.org/download/
 http://wiki.ros.org/kinetic/Installation/Ubuntu
 
 ### RTC
+https://www.raspberrypi.org/forums/viewtopic.php?t=161133
+
+`sudo nano /boot/config.txt`
+
+Append to the bottom
+
+`dtoverlay=i2c-rtc,ds3231`
+
+`sudo nano /lib/udev/hwclock-set`
+
+Comment out the following
+
+```
+if [ -e /run/systemd/system ] ; then
+exit 0
+fi
+```
+
+##### Old method, might not be needed
 `sudo nano /etc/modules`
 Ensure the following are listed
 ```
