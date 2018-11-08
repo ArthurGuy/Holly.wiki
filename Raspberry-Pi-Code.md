@@ -25,7 +25,7 @@ ros-kinetic-amcl
 freenect
 supervisor
 ntpdate
-ntp
+chrony
 htop
 libqt4-dev
 ```
