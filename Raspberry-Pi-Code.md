@@ -22,6 +22,7 @@ ros-kinetic-pointcloud-to-laserscan
 ros-kinetic-map-server
 ros-kinetic-move-base
 ros-kinetic-amcl
+ros-kinetic-range-sensor-layer
 freenect
 supervisor
 ntpdate
