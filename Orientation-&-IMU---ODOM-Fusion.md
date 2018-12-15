@@ -13,8 +13,14 @@ Units and orientation need to be correct, these checks will confirm behaviour
 Yaw is zero when pointing east.
 
 
-
-
+### ekf_localization_node config
+```
+x,             y,              z
+roll,          pitch,          yaw
+x velocity,    y velocity,     z velocity
+roll velocity, pitch velocity, yaw velocity
+x accel,       y accel,        z accel
+```
 ### ROS
 - [REP-103](http://www.ros.org/reps/rep-0103.html) - Units and signs
 - [REP-145](http://www.ros.org/reps/rep-0145.html) - Sensor conventions
